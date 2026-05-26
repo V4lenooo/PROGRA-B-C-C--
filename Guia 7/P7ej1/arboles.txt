@@ -1,0 +1,19 @@
+preorden
+5 8 3 6 4 1 2
+inorden
+3 8 6 5 2 1 4
+postorden
+3 6 8 2 1 4 5 
+
+a2)
+raiz 5
+grado nivel valor padre y valor hermano
+5: 2, 3, nulo nulo
+8: 2, 1, 5, 4
+4: 1, 1, 5, nulo
+3: 0, 0, 8, 6
+6: 0, 0, 8, 3
+1: 1, 1, 4, nulo
+2: 0, 0, 1, nulo
+
+b) es de 3

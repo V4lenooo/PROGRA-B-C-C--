@@ -1,0 +1,22 @@
+Racing 20
+Martinez 25 A
+Rojas 27 A
+Rojo 24 S
+-
+Tigre 19
+Romero 24 A
+Martinez 18 A
+-
+Gimnasia 23
+Schelotto 20 A
+Fernandez 20 S
+-
+Argentinos 29
+Molina 30 A
+Romero 19 S
+-
+Aldosivi 7
+Werner 18 A
+Cabral 36 A
+Torres 19 S
+-
